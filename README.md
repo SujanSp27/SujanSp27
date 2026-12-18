@@ -71,15 +71,13 @@ status:      OPEN_TO_OPPORTUNITIES
 
 <div align="center">
 
-<img width="96%" src="https://raw.githubusercontent.com/SujanSp27/SujanSp27/output/github-snake-dark.svg" alt="Contribution Snake" />
+<img width="96%" src="https://raw.githubusercontent.com/SujanSp27/SujanSp27/output/github-snake-dark.svg?v=2" alt="Contribution Snake" />
 
 <br><br>
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=061821&quoteColor=E0F7F4&authorColor=38BDF8&symbolColor=14B8A6" alt="Daily Quote" />
 
 </div>
-
-<br>
 
 <!-- FOOTER: ANIMATED SCHEMATIC -->
 <img src="./assets/xr-footer.svg" width="100%" alt="Animated Blueprint Footer" />
