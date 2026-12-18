@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041016"/>
+      <stop offset="100%" stop-color="#0A2837"/>
+    </linearGradient>
+    <filter id="g2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#134154" stroke-width="0.6" stroke-opacity="0.34"/>
+    </pattern>
+    <clipPath id="clip2">
+      <rect x="8" y="8" width="1184" height="264" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .dash-a { stroke-dasharray: 7 6; animation: df 2.8s linear infinite; }
+    .dash-b { stroke-dasharray: 5 7; animation: dfr 3.6s linear infinite; }
+    .blink { animation: bl 2s ease-in-out infinite; }
+    @keyframes df { to { stroke-dashoffset: -26; } }
+    @keyframes dfr { to { stroke-dashoffset: 24; } }
+    @keyframes bl { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#clip2)">
+    <rect width="1200" height="280" fill="url(#bg2)"/>
+    <rect width="1200" height="280" fill="url(#grid2)"/>
+
+    <!-- Header Strip -->
+    <g class="mono" font-size="10.5" letter-spacing="2.2">
+      <circle cx="44" cy="36" r="3.5" fill="#14B8A6" class="blink" filter="url(#g2)"/>
+      <text x="56" y="40" fill="#E0F7F4">01 // SYSTEM ARCHITECTURE · LIVE DATA PIPELINE</text>
+      <text x="1154" y="40" fill="#F8FAFC" text-anchor="end">PROTO: REST · WS · WEBRTC · JWT</text>
+      <line x1="36" y1="54" x2="1164" y2="54" stroke="#134154" stroke-width="1"/>
+    </g>
+
+    <!-- Connecting Blueprint Conduit Paths -->
+    <g fill="none" stroke="#246D8A" stroke-width="1.8">
+      <path d="M 244 150 H 336"/>
+      <path d="M 550 150 H 644"/>
+      <path d="M 858 150 H 952"/>
+      <!-- Feedback Return Arc -->
+      <path class="dash-b" d="M 1054 214 V 236 Q 1054 246 1044 246 H 152 Q 142 246 142 236 V 214" stroke="#F8FAFC" stroke-width="1.2" opacity="0.72"/>
+    </g>
+
+    <!-- Animated Glowing Data Packets -->
+    <g filter="url(#g2)">
+      <circle r="4" fill="#14B8A6">
+        <animateMotion dur="2.1s" repeatCount="indefinite" path="M 244,150 L 336,150"/>
+      </circle>
+      <circle r="3.5" fill="#FFFFFF">
+        <animateMotion dur="2.1s" begin="-0.7s" repeatCount="indefinite" path="M 550,150 L 644,150"/>
+      </circle>
+      <circle r="4" fill="#14B8A6">
+        <animateMotion dur="2.1s" begin="-1.3s" repeatCount="indefinite" path="M 858,150 L 952,150"/>
+      </circle>
+      <!-- Return Telemetry Packet -->
+      <circle r="3" fill="#F8FAFC">
+        <animateMotion dur="4.8s" repeatCount="indefinite" path="M 1054,214 L 1054,246 L 142,246 L 142,214"/>
+      </circle>
+    </g>
+
+    <!-- NODE 1: CLIENT LAYER -->
+    <g transform="translate(42, 86)">
+      <rect width="202" height="128" rx="10" fill="#08202C" fill-opacity="0.72" stroke="#F8FAFC" stroke-width="1.3"/>
+      <path d="M 0 18 V 6 Q 0 0 6 0 H 22 M 180 128 H 196 Q 202 128 202 122 V 110" fill="none" stroke="#14B8A6" stroke-width="2"/>
+      <circle cx="182" cy="20" r="3" fill="#14B8A6" class="blink"/>
+      <text x="16" y="25" fill="#F8FAFC" font-size="9.5" letter-spacing="2" class="mono">LAYER 01</text>
+      <text x="16" y="54" fill="#FFFFFF" font-size="16" font-weight="700" letter-spacing="1" class="sans">CLIENT UI</text>
+      <line x1="16" y1="68" x2="186" y2="68" stroke="#134154" stroke-width="1"/>
+      <text x="16" y="90" fill="#99D8D0" font-size="10.5" class="mono">React · Vite · EJS</text>
+      <text x="16" y="109" fill="#6AA8B8" font-size="10.5" class="mono">Tailwind · Chart.js</text>
+    </g>
+
+    <!-- NODE 2: REALTIME & AUTH GATEWAY -->
+    <g transform="translate(336, 86)">
+      <rect width="214" height="128" rx="10" fill="#0B2938" fill-opacity="0.78" stroke="#14B8A6" stroke-width="1.4"/>
+      <path d="M 0 18 V 6 Q 0 0 6 0 H 22 M 192 128 H 208 Q 214 128 214 122 V 110" fill="none" stroke="#E0F7F4" stroke-width="2"/>
+      <!-- Pulsing Radar Ring -->
+      <circle cx="190" cy="20" r="4" fill="none" stroke="#14B8A6" stroke-width="1.2">
+        <animate attributeName="r" values="3;9;3" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="190" cy="20" r="2.5" fill="#14B8A6"/>
+      <text x="16" y="25" fill="#F8FAFC" font-size="9.5" letter-spacing="2" class="mono">LAYER 02</text>
+      <text x="16" y="54" fill="#FFFFFF" font-size="16" font-weight="700" letter-spacing="1" class="sans">REAL-TIME &amp; AUTH</text>
+      <line x1="16" y1="68" x2="198" y2="68" stroke="#246D8A" stroke-width="1"/>
+      <text x="16" y="90" fill="#E0F7F4" font-size="10.5" class="mono">Socket.IO · WebRTC</text>
+      <text x="16" y="109" fill="#99D8D0" font-size="10.5" class="mono">JWT Auth · REST APIs</text>
+    </g>
+
+    <!-- NODE 3: BACKEND ENGINE -->
+    <g transform="translate(644, 86)">
+      <rect width="214" height="128" rx="10" fill="#08202C" fill-opacity="0.72" stroke="#E0F7F4" stroke-width="1.4"/>
+      <path d="M 0 18 V 6 Q 0 0 6 0 H 22 M 192 128 H 208 Q 214 128 214 122 V 110" fill="none" stroke="#14B8A6" stroke-width="2"/>
+      <circle cx="192" cy="20" r="3" fill="#14B8A6" class="blink"/>
+      <text x="16" y="25" fill="#F8FAFC" font-size="9.5" letter-spacing="2" class="mono">LAYER 03</text>
+      <text x="16" y="54" fill="#FFFFFF" font-size="16" font-weight="700" letter-spacing="1" class="sans">BACKEND CORE</text>
+      <line x1="16" y1="68" x2="198" y2="68" stroke="#134154" stroke-width="1"/>
+      <text x="16" y="90" fill="#E0F7F4" font-size="10.5" class="mono">Java · Spring Boot</text>
+      <text x="16" y="109" fill="#99D8D0" font-size="10.5" class="mono">Node.js · Express.js</text>
+    </g>
+
+    <!-- NODE 4: PERSISTENCE & DEPLOY -->
+    <g transform="translate(952, 86)">
+      <rect width="204" height="128" rx="10" fill="#08202C" fill-opacity="0.72" stroke="#F8FAFC" stroke-width="1.3"/>
+      <path d="M 0 18 V 6 Q 0 0 6 0 H 22 M 182 128 H 198 Q 204 128 204 122 V 110" fill="none" stroke="#14B8A6" stroke-width="2"/>
+      <circle cx="182" cy="20" r="3" fill="#14B8A6" class="blink"/>
+      <text x="16" y="25" fill="#F8FAFC" font-size="9.5" letter-spacing="2" class="mono">LAYER 04</text>
+      <text x="16" y="54" fill="#FFFFFF" font-size="16" font-weight="700" letter-spacing="1" class="sans">DATA &amp; CLOUD</text>
+      <line x1="16" y1="68" x2="188" y2="68" stroke="#134154" stroke-width="1"/>
+      <text x="16" y="90" fill="#99D8D0" font-size="10.5" class="mono">MySQL · MongoDB</text>
+      <text x="16" y="109" fill="#6AA8B8" font-size="10.5" class="mono">Vercel · Netlify · Render</text>
+    </g>
+
+    <!-- Arrows labels -->
+    <g class="mono" font-size="8.5" fill="#6AA8B8" text-anchor="middle" letter-spacing="1.2">
+      <text x="290" y="138">REQ/WS</text>
+      <text x="597" y="138">VERIFIED</text>
+      <text x="905" y="138">QUERY</text>
+      <text x="600" y="261" fill="#F8FAFC">LIVE RESPONSE &amp; TELEMETRY LOOP</text>
+    </g>
+
+    <!-- Outer Border + Corner Brackets -->
+    <rect x="8" y="8" width="1184" height="264" rx="16" fill="none" stroke="#1B566E" stroke-width="1.5"/>
+    <g fill="none" stroke="#14B8A6" stroke-width="2.4" filter="url(#g2)">
+      <path d="M 8 46 V 24 Q 8 8 24 8 H 48"/>
+      <path d="M 1152 8 H 1176 Q 1192 8 1192 24 V 46"/>
+      <path d="M 8 234 V 256 Q 8 272 24 272 H 48"/>
+      <path d="M 1152 272 H 1176 Q 1192 272 1192 256 V 234"/>
+    </g>
+  </g>
+</svg>

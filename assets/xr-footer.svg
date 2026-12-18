@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#041016"/>
+      <stop offset="50%" stop-color="#0A2837"/>
+      <stop offset="100%" stop-color="#041016"/>
+    </linearGradient>
+    <filter id="g4" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid4" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#134154" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+    <clipPath id="clip4">
+      <rect x="8" y="8" width="1184" height="114" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .pulse4 { animation: p4 2.2s ease-in-out infinite; }
+    @keyframes p4 { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#clip4)">
+    <rect width="1200" height="130" fill="url(#bg4)"/>
+    <rect width="1200" height="130" fill="url(#grid4)"/>
+
+    <!-- Converging Signal Lines -->
+    <line x1="40" y1="65" x2="430" y2="65" stroke="#134154" stroke-width="1.2"/>
+    <line x1="770" y1="65" x2="1160" y2="65" stroke="#134154" stroke-width="1.2"/>
+
+    <circle r="3.5" fill="#14B8A6" filter="url(#g4)">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 40,65 L 430,65"/>
+    </circle>
+    <circle r="3.5" fill="#14B8A6" filter="url(#g4)">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 1160,65 L 770,65"/>
+    </circle>
+
+    <!-- Center Beacon -->
+    <circle cx="600" cy="65" r="36" fill="none" stroke="#14B8A6" stroke-width="0.8" opacity="0.35">
+      <animate attributeName="r" values="20;48;20" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <g class="mono" text-anchor="middle">
+      <text x="600" y="59" fill="#E0F7F4" font-size="13" letter-spacing="3.5" font-weight="700">END OF SCHEMATIC // SUJANSP27</text>
+      <text x="600" y="80" fill="#F8FAFC" font-size="10.5" letter-spacing="2.4">OPEN FOR IMPACTFUL SOFTWARE &amp; COLLABORATION</text>
+    </g>
+
+    <g class="mono" font-size="9.5" fill="#6AA8B8" letter-spacing="1.6">
+      <text x="42" y="102">LAT/SYS · LIVE</text>
+      <text x="1158" y="102" text-anchor="end">SIGNAL: OK</text>
+    </g>
+
+    <rect x="8" y="8" width="1184" height="114" rx="14" fill="none" stroke="#1B566E" stroke-width="1.4"/>
+    <g fill="none" stroke="#14B8A6" stroke-width="2.2" filter="url(#g4)">
+      <path d="M 8 38 V 22 Q 8 8 22 8 H 40"/>
+      <path d="M 1160 8 H 1178 Q 1192 8 1192 22 V 38"/>
+      <path d="M 8 92 V 108 Q 8 122 22 122 H 40"/>
+      <path d="M 1160 122 H 1178 Q 1192 122 1192 108 V 92"/>
+    </g>
+  </g>
+</svg>
