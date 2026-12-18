@@ -60,7 +60,7 @@ status:      OPEN_TO_OPPORTUNITIES
 <br><br>
 
 <a href="https://github.com/SujanSp27">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SujanSp27&bg_color=061821&color=E0F7F4&line=14B8A6&point=38BDF8&area=true&area_color=38BDF8&hide_border=false&border_color=134154&custom_title=TELEMETRY%20SIGNAL%20%2F%2F%20LIVE%20ACTIVITY" alt="Activity Graph" />
+  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SujanSp27&bg_color=061821&color=E0F7F4&line=14B8A6&point=38BDF8&area=true&area_color=38BDF8&hide_border=false&border_color=134154&custom_title=TELEMETRY%20SIGNAL%20%2F%2F%20LIVE%20ACTIVITY" alt="Activity Graph" />
 </a>
 
 </div>
